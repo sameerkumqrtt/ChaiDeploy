@@ -9,6 +9,9 @@ app.get('/', (req, res) => {
 app.get('/hi', (req, res) => {
   res.send('hii')
 })
+app.get('/look', (req, res) => {
+  res.send('you are so cute')
+})
 
 app.get('/login',(req,res)=>{
   res.send('you are logined')
